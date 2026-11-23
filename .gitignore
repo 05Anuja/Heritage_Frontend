@@ -18,6 +18,8 @@ build/
 # zip
 *.zip
 
+constants.js
+
 # Logs
 npm-debug.log*
 yarn-debug.log*
