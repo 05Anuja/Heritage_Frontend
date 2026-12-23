@@ -1,12 +1,13 @@
 import React from "react";
-import Hero from "../components/home/Hero";
+import ProductsHero from "../components/products/ProductsHero";
+import CategorySection from "../components/products/CategorySection";
 
 const Products = () => {
   return (
-    <>
-      {/* <Hero /> */}
-      Products
-    </>
+    <main>
+      <ProductsHero />
+      <CategorySection />
+    </main>
   );
 };
 
