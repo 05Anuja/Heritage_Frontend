@@ -4,7 +4,7 @@ import { ChevronRight, Flower } from "lucide-react";
 
 const ProductsHero = () => {
   return (
-    <section className="bg-[#FBF0DE] px-5 py-14 md:py-20">
+    <section className="bg-[#FFF5E8] px-5 py-14 md:py-20">
       <div className="max-w-4xl mx-auto text-center">
         {/* Eyebrow */}
         <p className="text-[#A17B3C] text-[10px] md:text-xl tracking-[0.35em] uppercase font-semibold mb-4">

@@ -3,3 +3,21 @@
 * {
     font-family: 'Times New Roman', Times, serif;
 }
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.category-swiper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.category-swiper .swiper-slide {
+  height: auto;
+}
