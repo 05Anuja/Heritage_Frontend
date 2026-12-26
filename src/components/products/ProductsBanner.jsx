@@ -24,7 +24,7 @@ const ProductsBanner = () => {
               THE HERITAGE BHARAT EXPERIENCE
             </p>
 
-            <h2 className="font-serif text-3xl md:text-5xl text-white leading-tight mb-5">
+            <h2 className="font-serif text-3xl md:text-3xl text-white leading-tight mb-5">
               Tradition Woven Into Every Thread
             </h2>
 

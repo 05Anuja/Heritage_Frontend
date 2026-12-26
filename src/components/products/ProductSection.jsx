@@ -99,19 +99,19 @@ const ProductSection = () => {
       : products.filter((product) => product.category === activeCategory);
 
   return (
-    <section className="bg-[#FAF6ED] py-16 md:py-20 px-5">
+    <section className="bg-[#FDF0DC] py-16 md:py-20 px-5">
       <div className="max-w-7xl mx-auto">
         {/* Section Heading */}
         <div className="text-center mb-10">
-          <p className="text-[#A17B3C] text-[10px] md:text-xs tracking-[0.3em] font-semibold mb-3">
+          <p className="text-[#A17B3C] text-[10px] md:text-xl tracking-[0.35em] font-semibold mb-3">
             HANDPICKED FOR YOU
           </p>
 
-          <h2 className="font-serif text-3xl md:text-4xl text-[#542C1B] mb-4">
+          <h2 className="font-serif text-2xl md:text-2xl text-[#542C1B] mb-4">
             Our Exclusive Collection
           </h2>
 
-          <p className="text-sm text-[#80664F] max-w-xl mx-auto leading-7">
+          <p className="text-sm md:text-base text-[#80664F] max-w-xl mx-auto leading-7">
             Discover timeless designs and beautifully crafted pieces that bring
             together tradition and contemporary elegance.
           </p>
@@ -163,15 +163,15 @@ const ProductSection = () => {
         )}
 
         {/* View All Button */}
-        <div className="text-center mt-12">
+        {/* <div className="text-center mt-12">
           <Link
-            to="/products"
+            to="/collections"
             className="inline-flex items-center gap-3 bg-[#542C1B] text-white px-8 py-3.5 text-xs tracking-wider rounded-sm hover:bg-[#713D25] transition-all duration-300"
           >
-            EXPLORE ALL PRODUCTS
+            EXPLORE ALL COLLECTIONS
             <ArrowRight size={16} />
           </Link>
-        </div>
+        </div> */}
       </div>
     </section>
   );

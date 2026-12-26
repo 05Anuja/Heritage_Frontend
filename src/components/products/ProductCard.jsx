@@ -21,13 +21,13 @@ const ProductCard = ({ product }) => {
         )}
 
         {/* Wishlist */}
-        <button
+        {/* <button
           type="button"
           aria-label={`Add ${product.name} to wishlist`}
           className="absolute top-3 right-3 w-9 h-9 rounded-full bg-[#FFFCF5] flex items-center justify-center text-[#542C1B] hover:bg-[#542C1B] hover:text-white transition-all"
         >
           <Heart size={17} />
-        </button>
+        </button> */}
 
         {/* View Product */}
         <Link
@@ -49,7 +49,7 @@ const ProductCard = ({ product }) => {
           {product.name}
         </h3>
 
-        <div className="flex items-center gap-2 mt-2">
+        {/* <div className="flex items-center gap-2 mt-2">
           <span className="text-sm font-medium text-[#542C1B]">
             ₹{product.price.toLocaleString("en-IN")}
           </span>
@@ -59,7 +59,7 @@ const ProductCard = ({ product }) => {
               ₹{product.originalPrice.toLocaleString("en-IN")}
             </span>
           )}
-        </div>
+        </div> */}
       </div>
     </div>
   );
